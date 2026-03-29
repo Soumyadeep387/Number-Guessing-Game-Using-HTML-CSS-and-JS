@@ -1,0 +1,223 @@
+/* Modern gaming style for Number Guessing Game */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  background: radial-gradient(circle at 20% 15%, #2e1e6a, #0e122f 54%, #05080f);
+  color: #eef2ff;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.45;
+  padding: 1rem;
+}
+
+.container {
+  width: min(90vw, 480px);
+  padding: 2.2rem;
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(16, 18, 43, 0.92), rgba(42, 35, 78, 0.72));
+  box-shadow: 0 20px 50px rgba(15, 16, 38, 0.46), inset 0 0 2px rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(209, 189, 255, 0.22);
+}
+
+h1 {
+  font-size: 1.85rem;
+  margin-bottom: 0.6rem;
+  text-align: center;
+  letter-spacing: 0.5px;
+  color: #f6f8ff;
+  text-shadow: 0 0 14px rgba(130, 120, 245, 0.45);
+}
+
+p {
+  font-size: 1.02rem;
+  margin-bottom: 1rem;
+  color: #d2d8ff;
+  text-align: center;
+}
+
+.input-section {
+  position: relative;
+  margin: 0.7rem auto 1rem;
+  width: 60%;
+}
+
+#guessInput {
+  width: 30%;
+  padding: 0.88rem 1rem;
+  border: 1px solid #7668d0;
+  border-radius: 12px;
+  background: rgba(16, 17, 42, 0.8);
+  color: #f6f8ff;
+  font-size: 1rem;
+  text-align: center;
+  outline: none;
+  transition: transform 0.25s ease, border 0.25s ease, box-shadow 0.25s ease;
+}
+
+#guessInput::placeholder {
+  color: #a0a8d0;
+  animation: placeholderMove 2s infinite;
+}
+
+@keyframes placeholderMove {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+#guessInput:hover,
+#guessInput:focus {
+  border-color: #ac9cff;
+  box-shadow: 0 0 0 4px rgba(139, 127, 240, 0.18), 0 8px 18px rgba(0, 0, 0, 0.25);
+  transform: translateY(-1px);
+}
+
+#guessBtn {
+  width: 30%;
+  margin: 1rem auto 0;
+  display: block;
+  padding: 0.82rem;
+  border-radius: 14px;
+  border: 1px solid #a78eff;
+  background: linear-gradient(120deg, #b27bff, #6934ff);
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  transition: transform 0.23s ease, box-shadow 0.23s ease, filter 0.23s ease;
+  box-shadow: 0 8px 14px rgba(89, 66, 175, 0.45);
+}
+
+#guessBtn:hover {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: 0 12px 20px rgba(95, 63, 200, 0.57);
+  filter: brightness(1.05);
+}
+
+#guessBtn:active {
+  transform: translateY(1px) scale(0.99);
+  box-shadow: 0 4px 10px rgba(84, 56, 188, 0.63);
+  filter: brightness(0.98);
+}
+
+h2 {
+  text-align: center;
+  margin-top: 1.2rem;
+  letter-spacing: 0.8px;
+  font-size: 1.18rem;
+  color: #d5e0ff;
+}
+
+#feedback {
+  min-height: 2.0rem;
+  font-weight: 600;
+  line-height: 1.45;
+  font-size: 1.05rem;
+  margin-top: 0.35rem;
+  text-align: center;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 0.65rem;
+  background: rgba(40, 29, 90, 0.5);
+  color: #f5f8ff;
+  transition: background 0.24s ease, color 0.24s ease, transform 0.2s ease;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+#feedback:empty {
+  min-height: 0.75rem;
+  padding: 0;
+  background: transparent;
+}
+
+.feedback-warn {
+  color: #ffee8e;
+}
+
+.feedback-error {
+  color: #ff8aa1;
+}
+
+.feedback-success {
+  color: #9ff4b9;
+}
+
+/* Tablet styles */
+@media (max-width: 768px) {
+  .container {
+    width: min(95vw, 500px);
+    padding: 2rem;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  .input-section {
+    width: 70%;
+  }
+
+  #guessBtn {
+    width: 70%;
+  }
+
+  #feedback {
+    font-size: 1rem;
+  }
+}
+
+/* Mobile styles */
+@media (max-width: 480px) {
+  body {
+    padding: 0.5rem;
+  }
+
+  .container {
+    width: 100%;
+    padding: 1.5rem;
+    border-radius: 16px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 0.95rem;
+  }
+
+  .input-section {
+    width: 100%;
+  }
+
+  #guessInput {
+    width: 100%;
+    font-size: 1rem;
+    padding: 1rem;
+  }
+
+  #guessBtn {
+    width: 100%;
+    font-size: 1rem;
+    padding: 1rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+
+  #feedback {
+    font-size: 0.95rem;
+    padding: 0.8rem;
+    min-height: 2.5rem;
+  }
+}
