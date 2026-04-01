@@ -1,3 +1,9 @@
+// Import and initialize Vercel Speed Insights
+import { injectSpeedInsights } from 'https://cdn.jsdelivr.net/npm/@vercel/speed-insights@2/dist/index.mjs';
+
+// Initialize Speed Insights
+injectSpeedInsights();
+
 const guessInput = document.getElementById("guessInput");
 const feedback = document.getElementById("feedback");
 let randomNumber = Math.floor(Math.random() * 20) + 1;

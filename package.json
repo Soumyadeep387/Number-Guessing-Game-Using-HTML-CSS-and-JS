@@ -1,0 +1,23 @@
+{
+  "name": "number-guessing-game",
+  "version": "1.0.0",
+  "description": "A simple number guessing game built with HTML, CSS, and JavaScript",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Soumyadeep387/Number-Guessing-Game-Using-HTML-CSS-and-JS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Soumyadeep387/Number-Guessing-Game-Using-HTML-CSS-and-JS/issues"
+  },
+  "homepage": "https://github.com/Soumyadeep387/Number-Guessing-Game-Using-HTML-CSS-and-JS#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}

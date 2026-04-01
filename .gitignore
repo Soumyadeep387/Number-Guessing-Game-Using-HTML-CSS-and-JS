@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Package manager lock files (keep these for reproducibility)
+# package-lock.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build outputs
+dist/
+build/
+out/
